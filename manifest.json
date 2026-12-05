@@ -52,7 +52,8 @@
     {
       "src": "icon.png",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any",
+      "sizes":"121x120"
     }
   ],
   "screenshots": [
