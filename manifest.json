@@ -56,16 +56,7 @@
       "sizes":"121x121"
     }
   ],
-  "screenshots": [
-    {
-      "src": "screenshots/1.png",
-      "label": "Text Mode"
-    },
-    {
-      "src": "screenshots/2.png",
-      "label": "Graphical Mode"
-    }
-  ],
+  
   "shortcuts": [
     {
       "name": "Switch to graphical mode",
