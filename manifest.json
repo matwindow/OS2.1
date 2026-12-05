@@ -1,22 +1,100 @@
-{
-  id:"matos 2.1",
-  name:"MatOS 2.1 - The most nice WebOS ever made",
-  shortname:"MatOS 2.1",
-  description:"The nicest WebOS ever made!",
-  start_url:"index.html",
-  scope:"/OS2.1",
-  theme_color:"#000000",
-  background_color:"#101010",
-  categories:["utility","calc","os","web","no-instal","calculator","game","games","apps","app","launcher","in-web","paint","draw","drawing","crazy","insane","perfect","purfect","cool","hot","sun","moon","wallpaper","desktop","github","github-pages","html","css","js","javascript","yml","html5","text","txt","terminal","cmd"],
-  icons:[{src:"icon.png",type:"image/png",purpose:"any"}],
-screenshots:[{src:"screenshots/1.png",label:"Text Mode"},{src:"screenshots/2.png",label:"Graphical Mode"}],
-shortcuts:[{name:"Switch to graphical mode",shortname:"Graphical Mode",description:"Switch your OS'es look to graphical mode.",url:"index.html?action=\"setting\"&actkey:\"os_look\"&actval=\"graph\"&close=\"instant\"",icon:"icons/browser/shortcuts/graph_mode.png"},{name:"Switch to text mode",shortname:"Text Mode",description:"Switch your OS'es look to text mode.",url:"index.html?action=\"setting\"&actkey:\"os_look\"&actval=\"text\"&close=\"instant\"",icon:"icons/browser/shortcuts/graph_mode.png"}],
-protocol_handlers:[{
-  protocol:"web+matosaction",
-  url:"/OS/index.html?%s",
-  title:"Open An Action In MatOS 2.1"
-}],
-file_handlers:[{}],
-edge_side_panel:{},
 
+{
+  "id": "/OS2.1/",
+  "name": "MatOS 2.1 - The most nice WebOS ever made",
+  "short_name": "MatOS 2.1",
+  "description": "The nicest WebOS ever made!",
+  "start_url": "index.html",
+  "scope": "/OS2.1/",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#101010",
+  "categories": [
+    "utility",
+    "calc",
+    "os",
+    "web",
+    "no-instal",
+    "calculator",
+    "game",
+    "games",
+    "apps",
+    "app",
+    "launcher",
+    "in-web",
+    "paint",
+    "draw",
+    "drawing",
+    "crazy",
+    "insane",
+    "perfect",
+    "purfect",
+    "cool",
+    "hot",
+    "sun",
+    "moon",
+    "wallpaper",
+    "desktop",
+    "github",
+    "github-pages",
+    "html",
+    "css",
+    "js",
+    "javascript",
+    "yml",
+    "html5",
+    "text",
+    "txt",
+    "terminal",
+    "cmd"
+  ],
+  "icons": [
+    {
+      "src": "icon.png",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/1.png",
+      "label": "Text Mode"
+    },
+    {
+      "src": "screenshots/2.png",
+      "label": "Graphical Mode"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Switch to graphical mode",
+      "short_name": "Graphical Mode",
+      "description": "Switch your OS's look to graphical mode.",
+      "url": "index.html?action=setting&actkey=os_look&actval=graph&close=instant",
+      "icons": [
+        {
+          "src": "icons/browser/shortcuts/graph_mode.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Switch to text mode",
+      "short_name": "Text Mode",
+      "description": "Switch your OS's look to text mode.",
+      "url": "index.html?action=setting&actkey=os_look&actval=text&close=instant",
+      "icons": [
+        {
+          "src": "icons/browser/shortcuts/text_mode.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "protocol_handlers": [
+    {
+      "protocol": "web+matosaction",
+      "url": "/OS2.1/index.html?%s"
+    }
+  ]
 }
